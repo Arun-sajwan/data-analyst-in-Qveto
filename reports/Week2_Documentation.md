@@ -29,8 +29,10 @@ The following files were used:
 | `data/processed/cleaned_superstore.csv` | Primary full-dataset transaction source |
 | `data/processed/standardized_superstore.csv` | Standardized transaction source used for validation |
 | `Week2_KPI_Product_Customer_Region_Analysis/kpi_tables/Dashbord_data_.xlsx` | Presentation-ready KPI and dimension summaries |
+| `Week2_KPI_Product_Customer_Region_Analysis/kpi_tables/Final KPI Workbook.xlsx`|KPI and dimension summaries|
 | `Week2_KPI_Product_Customer_Region_Analysis/kpi_tables/KPI_DEFINITIONS_TEMPLATE.md` | KPI definitions and calculation guidance |
-| `week2_integration_notes_Report.md` | Integration rules and reconciliation notes |
+| `Week2_KPI_Product_Customer_Region_Analysis/week2_integration_notes_Report.md` | Integration rules and reconciliation notes |
+|`Week2_KPI_Product_Customer_Region_Analysis/reports/Day_10_Final_Supporting_Data_Validation_Report.md`|Validating data for Dashbord KPI Data|
 | `Week1_Data_Collection_Cleaning_EDA/reports/` | Week 1 baseline reports and context |
 
 ***Supporting analysis files:*** Multiple Week 1 & week 2 analysis workbooks, spreadsheets, notebooks, and reports were used to establish the project baseline. Review the complete set under `Week1_Data_Collection_Cleaning_EDA/` And `Week2_KPI_Product_Customer_Region_Analysis/`.
